@@ -84,6 +84,9 @@ and update them.
     skills/flagsmith-prove-it/   the Agent Skill (+ verified CLI notes)
     docs/cli-notes.md            every CLI command I ran, with output
 
+## Demo video
+https://www.youtube.com/watch?v=pnI2dulLRaQ
+
 ## Screenshots
 ### 1. Mission Control — Experiment Dashboard
 
