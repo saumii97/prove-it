@@ -57,7 +57,7 @@ a typed override if the result is not conclusive) and **Reject**. It calls the s
   Control to test the approval path. The experiment is completed, with `variant_b` rolled
   out in the Development environment. The override is recorded in `recommendation.json`.
 - Not done: self-hosted Flagsmith (Track 3).
-- Agent run and token count for the skill: [fill in after the demo run]
+- No agent run was possible: my agent quota ran out during the hackathon, so I ran the skill commands by hand and verified them. The compact results read (`--jq`) returns 224 characters against 764 for the full response, about 71% smaller. That is output size, not a measured agent token count.
 
 ## Run it
 ```bash
