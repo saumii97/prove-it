@@ -1,0 +1,7 @@
+{
+  "state": "not_conclusive",
+  "message": "NOT CONCLUSIVE. Win probability is 95%, but the 95% interval (-5.2% to +59.8%) includes zero. Do not roll out yet. Collect more data.",
+  "updated": "2026-11-29T15:54:47",
+  "decision": "approved_rollout_variant_b",
+  "override": true
+}
