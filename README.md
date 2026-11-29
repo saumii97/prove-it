@@ -85,3 +85,47 @@ and update them.
     docs/cli-notes.md            every CLI command I ran, with output
 
 ## Screenshots
+### 1. Mission Control — Experiment Dashboard
+
+![Mission Control](docs/Screenshot_2026-11-29_18:09:47.png)
+![Mission Control](docs/Screenshot_2026-11-29_17:57:12.png)
+
+### 2. Flagsmith — Experiment Configuration
+
+![Experiment Configuration](docs/Screenshot_2026-11-29_17:44:01.png)
+
+### 3. Flagsmith — Feature Flags
+
+![Feature Flags](docs/Screenshot_2026-11-29_17:43:52.png)
+
+### 4. Flagsmith — Conversion Metrics
+
+![Conversion Metrics](docs/Screenshot_2026-11-29_17:43:38.png)
+
+### 5. Experiment Results — CLI
+
+![Experiment Results](docs/Screenshot_2026-11-29_17:49:10.png)
+
+### 6. Agent Skill — Execution and Verification
+
+![Agent Skill](docs/Screenshot_2026-11-29_17:48:42.png)
+
+### 7. Running main app
+
+![Flask Server](docs/Screenshot_2026-11-29_17:50:40.png)
+
+### 8. Simulated Traffic
+
+![Simulated Traffic](docs/Screenshot_2026-11-29_17:49:48.png)
+
+### 9. HTTP Verification
+
+![HTTP Verification](docs/Screenshot_2026-11-29_17:48:52.png)
+
+### 10. Rollout Approval and Override
+
+![Rollout Approval](docs/Screenshot_2026-11-29_17:50:17.png)
+
+### 11. Flagsmith Experiment Overview
+
+![Experiment Overview](docs/Screenshot_2026-11-29_17:43:27.png)
