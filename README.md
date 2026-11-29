@@ -77,3 +77,9 @@ and update them.
 
 ## Layout
 
+
+    app.py                       landing page, flag + events
+    mission.py                   Mission Control + honesty rule + approval gate
+    simulate/traffic.py          SIMULATED traffic
+    skills/flagsmith-prove-it/   the Agent Skill (+ verified CLI notes)
+    docs/cli-notes.md            every CLI command I ran, with output
