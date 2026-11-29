@@ -83,3 +83,5 @@ and update them.
     simulate/traffic.py          SIMULATED traffic
     skills/flagsmith-prove-it/   the Agent Skill (+ verified CLI notes)
     docs/cli-notes.md            every CLI command I ran, with output
+
+## Screenshots
